@@ -1,0 +1,29 @@
+Test Case 1:
+Input: admin / 1234
+Expected Output: Login Successful
+Actual Output: Login Successful
+Status: Pass
+
+Test Case 2:
+Input: admin / wrong
+Expected Output: Invalid Credentials
+Actual Output: Invalid Credentials
+Status: Pass
+
+Test Case 3:
+Input: wrong / 1234
+Expected Output: Invalid Credentials
+Actual Output: Invalid Credentials
+Status: Pass
+
+Test Case 4:
+Input: empty / empty
+Expected Output: Error message
+Actual Output: Invalid Credentials
+Status: Fail
+
+Test Case 5:
+Input: admin / empty
+Expected Output: Error message
+Actual Output: Invalid Credentials
+Status: Fail

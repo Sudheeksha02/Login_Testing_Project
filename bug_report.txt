@@ -1,0 +1,11 @@
+Bug 1:
+Issue: Empty inputs ki proper error message ledhu
+Expected: "Fields cannot be empty"
+Actual: "Invalid Credentials"
+Severity: Medium
+
+Bug 2:
+Issue: System differentiate cheyyatledu wrong username vs wrong password
+Expected: Specific error message
+Actual: Same error for all
+Severity: Low
